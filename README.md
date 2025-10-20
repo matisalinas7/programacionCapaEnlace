@@ -74,14 +74,12 @@ Simulador de red que incluye:
 ### Prueba Básica
 
 ```bash
-javac *.java
 java DataLinkLayerTest
 ```
 
 ### Simulador de Red
 
 ```bash
-javac *.java
 java NetworkSimulator
 ```
 
