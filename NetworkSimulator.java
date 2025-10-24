@@ -9,7 +9,7 @@ public class NetworkSimulator {
     
     private static final int NUM_NODES = 3;
     private static final double ERROR_RATE = 0.1;  // 10% de probabilidad de error
-    private static final double LOSS_RATE = 0.05;  // 5% de probabilidad de pérdida
+    private static final double LOSS_RATE = 0.02;  // 2% de probabilidad de pérdida
     
     private DataLinkLayer[] nodes;
     private ExecutorService executor;
@@ -54,7 +54,6 @@ public class NetworkSimulator {
                 public void sendFrame(byte[] frameData) {
                     // Simular transmisión con posibles errores y pérdidas
                     if (random.nextDouble() > LOSS_RATE) {
-                        // Marco no se pierde, pero puede corromperse
                         if (random.nextDouble() < ERROR_RATE) {
                             // Introducir error aleatorio
                             int errorPosition = random.nextInt(frameData.length);
